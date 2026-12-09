@@ -1,0 +1,2036 @@
+{
+  "server": "Winter Star",
+  "timezone": "Europe/Berlin",
+  "days": {
+    "monday": [
+      {
+        "time": "00:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "00:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "01:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "01:30",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "02:00",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "02:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "03:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "03:30",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "04:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "04:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "05:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "05:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "06:00",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "06:30",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "07:00",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "07:30",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "08:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "08:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "09:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "09:30",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "10:00",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "10:30",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "11:00",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "11:30",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "12:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "12:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "13:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "13:30",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "14:00",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "14:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "15:00",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "15:30",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "16:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "16:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "17:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "17:30",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "18:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "18:30",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "19:00",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "19:30",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "20:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "20:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "21:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "21:30",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "22:00",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "22:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "23:00",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "23:30",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      }
+    ],
+    "tuesday": [
+      {
+        "time": "00:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "00:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "01:00",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "01:30",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "02:00",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "02:30",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "03:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "03:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "04:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "04:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "05:00",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "05:30",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "06:00",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "06:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "07:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "07:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "08:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "08:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "09:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "09:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "10:00",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "10:30",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "11:00",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "11:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "12:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "12:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "13:00",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "13:30",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "14:00",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "14:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "15:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "15:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "16:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "16:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "17:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "17:30",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "18:00",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "18:30",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "19:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "19:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "20:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "20:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "21:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "21:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "22:00",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "22:30",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "23:00",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "23:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      }
+    ],
+    "wednesday": [
+      {
+        "time": "00:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "00:30",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "01:00",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "01:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "02:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "02:30",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "03:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "03:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "04:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "04:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "05:00",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "05:30",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "06:00",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "06:30",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "07:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "07:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "08:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "08:30",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "09:00",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "09:30",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "10:00",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "10:30",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "11:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "11:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "12:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "12:30",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "13:00",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "13:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "14:00",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "14:30",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "15:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "15:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "16:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "16:30",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "17:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "17:30",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "18:00",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "18:30",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "19:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "19:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "20:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "20:30",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "21:00",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "21:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "22:00",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "22:30",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "23:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "23:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      }
+    ],
+    "thursday": [
+      {
+        "time": "00:00",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "00:30",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "01:00",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "01:30",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "02:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "02:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "03:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "03:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "04:00",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "04:30",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "05:00",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "05:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "06:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "06:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "07:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "07:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "08:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "08:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "09:00",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "09:30",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "10:00",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "10:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "11:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "11:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "12:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "12:30",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "13:00",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "13:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "14:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "14:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "15:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "15:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "16:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "16:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "17:00",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "17:30",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "18:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "18:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "19:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "19:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "20:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "20:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "21:00",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "21:30",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "22:00",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "22:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "23:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "23:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      }
+    ],
+    "friday": [
+      {
+        "time": "00:00",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "00:30",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "01:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "01:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "02:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "02:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "03:00",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "03:30",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "04:00",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "04:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "05:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "05:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "06:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "06:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "07:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "07:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "08:00",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "08:30",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "09:00",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "09:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "10:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "10:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "11:00",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "11:30",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "12:00",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "12:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "13:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "13:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "14:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "14:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "15:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "15:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "16:00",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "16:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "17:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "17:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "18:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "18:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "19:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "19:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "20:00",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "20:30",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "21:00",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "21:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "22:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "22:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "23:00",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "23:30",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      }
+    ],
+    "saturday": [
+      {
+        "time": "00:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "00:30",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "01:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "01:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "02:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "02:30",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "03:00",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "03:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "04:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "04:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "05:00",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "05:30",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "06:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "06:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "07:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "07:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "08:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "08:30",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "09:00",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "09:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "10:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "10:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "11:00",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "11:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "12:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "12:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "13:00",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "13:30",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "14:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "14:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "15:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "15:30",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "16:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "16:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "17:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "17:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "18:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "18:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "19:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "19:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "20:00",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "20:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "21:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "21:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "22:00",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "22:30",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "23:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "23:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      }
+    ],
+    "sunday": [
+      {
+        "time": "00:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "00:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "01:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "01:30",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "02:00",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "02:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "03:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "03:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "04:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "04:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "05:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "05:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "06:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "06:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "07:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "07:30",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "08:00",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "08:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "09:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "09:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "10:00",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "10:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "11:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "11:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "12:00",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "12:30",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "13:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "13:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "14:00",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "14:30",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "15:00",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "15:30",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "16:00",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "16:30",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "17:00",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "17:30",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "18:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "18:30",
+        "name": "Jorvik-Stall",
+        "location": null,
+        "source_name": "Jorvik-Stall"
+      },
+      {
+        "time": "19:00",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      },
+      {
+        "time": "19:30",
+        "name": "Moorland",
+        "location": null,
+        "source_name": "Moorland"
+      },
+      {
+        "time": "20:00",
+        "name": "Fort Pinta",
+        "location": null,
+        "source_name": "Fort Pinta"
+      },
+      {
+        "time": "20:30",
+        "name": "Silversong Pony Championat",
+        "location": "Moorland",
+        "source_name": "Pony"
+      },
+      {
+        "time": "21:00",
+        "name": "Rennstrecke der Baroness",
+        "location": "Silverglade",
+        "source_name": "Rennstrecke"
+      },
+      {
+        "time": "21:30",
+        "name": "Valedale",
+        "location": null,
+        "source_name": "Valedale"
+      },
+      {
+        "time": "22:00",
+        "name": "Silverglade",
+        "location": null,
+        "source_name": "Silverglade"
+      },
+      {
+        "time": "22:30",
+        "name": "New Hillcrest",
+        "location": null,
+        "source_name": "New Hillcrest"
+      },
+      {
+        "time": "23:00",
+        "name": "Firgrove",
+        "location": null,
+        "source_name": "Firgrove"
+      },
+      {
+        "time": "23:30",
+        "name": "Goldblatt",
+        "location": null,
+        "source_name": "Goldblatt"
+      }
+    ]
+  }
+}
