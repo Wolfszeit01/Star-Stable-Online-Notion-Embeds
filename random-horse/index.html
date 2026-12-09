@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pferde-Randomizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="randomizer">
+    <header>
+      <p class="eyebrow">STAR STABLE ONLINE</p>
+      <h1>Pferde-Randomizer</h1>
+      <p class="subtitle">Lass den Zufall entscheiden, welches Pferd du reitest.</p>
+    </header>
+
+    <section class="controls">
+      <label for="training-filter">Trainingsstatus</label>
+      <select id="training-filter">
+        <option value="all">Alle Pferde</option>
+        <option value="maximized">Nur austrainierte</option>
+        <option value="not-maximized">Nicht austrainierte</option>
+      </select>
+    </section>
+
+    <section class="result" aria-live="polite">
+      <p class="result-label">Dein Zufallspferd</p>
+      <h2 id="horse-name">Noch kein Pferd gezogen</h2>
+      <p id="horse-status"></p>
+    </section>
+
+    <button id="draw-button" type="button">
+      Zufallspferd ziehen
+    </button>
+
+    <p id="message" role="status"></p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
