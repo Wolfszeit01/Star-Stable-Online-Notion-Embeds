@@ -1,10 +1,10 @@
 {
   "active": true,
-  "season": "Winter",
-  "remaining_days": 23,
-  "progress": 0.008,
-  "championships_per_day": 6,
-  "start": "2026-12-01",
-  "end": "2026-12-31",
-  "updated_at": "2026-12-09T21:13:03.239663+01:00"
+  "season": "Brr, kalt",
+  "remaining_days": 35,
+  "progress": 0.024,
+  "championships_per_day": 4,
+  "start": "2026-12-02",
+  "end": "2027-01-12",
+  "updated_at": "2026-12-09T22:12:03.980975+01:00"
 }
