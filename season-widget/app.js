@@ -73,3 +73,6 @@ async function loadSeason() {
 }
 
 loadSeason();
+
+// Widget alle 15 Minuten aktualisieren
+setInterval(loadSeason, 15 * 60 * 1000);
