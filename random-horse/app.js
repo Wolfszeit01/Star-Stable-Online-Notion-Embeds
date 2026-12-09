@@ -10,7 +10,7 @@ let horses = [];
 
 async function loadHorses() {
   try {
-    const response = await fetch("../horses.json?t=" + Date.now());
+    const response = await fetch("https://wolfszeit01.github.io/Star-Stable-Online-Notion-Embeds/horses.json?t=" + Date.now());
 
     if (!response.ok) {
       throw new Error("Pferdedaten konnten nicht geladen werden.");
