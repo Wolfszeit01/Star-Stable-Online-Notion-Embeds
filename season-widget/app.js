@@ -3,7 +3,7 @@ async function loadSeason() {
   const container = document.getElementById("season-content");
 
   try {
-    const response = await fetch("../season.json");
+   const response = await fetch("../season.json?t=" + Date.now());
 
     if (!response.ok) {
       throw new Error("Season-Daten konnten nicht geladen werden.");
