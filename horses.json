@@ -1,0 +1,21 @@
+{
+  "updated_at": "2026-12-09T21:43:06.002455+00:00",
+  "count": 3,
+  "horses": [
+    {
+      "name": "Valor",
+      "training_status": "Maximiert",
+      "maximized": true
+    },
+    {
+      "name": "Winterspell",
+      "training_status": "Nicht begonnen",
+      "maximized": false
+    },
+    {
+      "name": "Berryclash",
+      "training_status": "Maximiert",
+      "maximized": true
+    }
+  ]
+}
