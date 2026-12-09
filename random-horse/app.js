@@ -1,5 +1,6 @@
 
 const horseName = document.getElementById("horse-name");
+console.log("Randomizer JavaScript wurde geladen");
 const horseStatus = document.getElementById("horse-status");
 const trainingFilter = document.getElementById("training-filter");
 const drawButton = document.getElementById("draw-button");
