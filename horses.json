@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T08:39:29.664055+00:00",
+  "updated_at": "2026-12-15T05:43:24.084290+00:00",
   "count": 4,
   "horses": [
     {
-      "name": "Test",
+      "name": "Holliberry",
       "training_status": "Nicht begonnen",
       "maximized": false
     },
@@ -14,8 +14,8 @@
     },
     {
       "name": "Winterspell",
-      "training_status": "Nicht begonnen",
-      "maximized": false
+      "training_status": "Maximiert",
+      "maximized": true
     },
     {
       "name": "Berryclash",
